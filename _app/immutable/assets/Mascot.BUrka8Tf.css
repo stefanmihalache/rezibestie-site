@@ -1,0 +1,1 @@
+.mascot.svelte-1ql23e4{color:var(--ink);display:block;overflow:visible}.bob.svelte-1ql23e4{transform-origin:60px 140px;animation:2.6s ease-in-out infinite svelte-1ql23e4-bob}.cheer.svelte-1ql23e4 .bob:where(.svelte-1ql23e4){animation-duration:.7s}.still.svelte-1ql23e4 .bob:where(.svelte-1ql23e4){animation:none}@keyframes svelte-1ql23e4-bob{50%{transform:translateY(-5px)}}
